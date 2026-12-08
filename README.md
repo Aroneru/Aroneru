@@ -46,7 +46,6 @@
 <p align="center">
   More: <a href="https://ramenramein.vercel.app">RAMENRAMEiN</a> (ramen restaurant site) ·
   <a href="https://github.com/Aroneru/BISINDO">BISINDO</a> (sign language recognition) ·
-  <a href="https://aroneru.github.io/us-sunlight-GIS/">US Sunlight GIS</a> (web map)
 </p>
 
 ### 📊 GitHub stats
