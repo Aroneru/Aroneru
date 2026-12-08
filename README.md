@@ -35,12 +35,12 @@
 ### 🚀 Projects
 
 <p align="center">
-  <a href="https://github.com/Aroneru/GitCity"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Aroneru&repo=GitCity&bg_color=0d1117&title_color=58a6ff&icon_color=8b949e&text_color=c9d1d9&border_color=30363d&description_lines_count=2" width="49%" alt="GitCity" /></a>
-  <a href="https://github.com/Aroneru/GameFeelLab"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Aroneru&repo=GameFeelLab&bg_color=0d1117&title_color=58a6ff&icon_color=8b949e&text_color=c9d1d9&border_color=30363d&description_lines_count=2" width="49%" alt="Game Feel Lab" /></a>
-  <a href="https://github.com/Aroneru/CekPDP"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Aroneru&repo=CekPDP&bg_color=0d1117&title_color=58a6ff&icon_color=8b949e&text_color=c9d1d9&border_color=30363d&description_lines_count=2" width="49%" alt="CekPDP" /></a>
-  <a href="https://github.com/Aroneru/GeoFishery"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Aroneru&repo=GeoFishery&bg_color=0d1117&title_color=58a6ff&icon_color=8b949e&text_color=c9d1d9&border_color=30363d&description_lines_count=2" width="49%" alt="GeoFishery" /></a>
-  <a href="https://github.com/Aroneru/auto-logbook-ipb"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Aroneru&repo=auto-logbook-ipb&bg_color=0d1117&title_color=58a6ff&icon_color=8b949e&text_color=c9d1d9&border_color=30363d&description_lines_count=2" width="49%" alt="Auto Logbook IPB" /></a>
-  <a href="https://github.com/Aroneru/satria-car-moto-clean"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Aroneru&repo=satria-car-moto-clean&bg_color=0d1117&title_color=58a6ff&icon_color=8b949e&text_color=c9d1d9&border_color=30363d&description_lines_count=2" width="49%" alt="Satria Car Moto" /></a>
+  <a href="https://github.com/Aroneru/GitCity"><img src="profile-cards/pin-gitcity.svg" width="49%" alt="GitCity" /></a>
+  <a href="https://github.com/Aroneru/GameFeelLab"><img src="profile-cards/pin-gamefeellab.svg" width="49%" alt="Game Feel Lab" /></a>
+  <a href="https://github.com/Aroneru/CekPDP"><img src="profile-cards/pin-cekpdp.svg" width="49%" alt="CekPDP" /></a>
+  <a href="https://github.com/Aroneru/GeoFishery"><img src="profile-cards/pin-geofishery.svg" width="49%" alt="GeoFishery" /></a>
+  <a href="https://github.com/Aroneru/auto-logbook-ipb"><img src="profile-cards/pin-auto-logbook-ipb.svg" width="49%" alt="Auto Logbook IPB" /></a>
+  <a href="https://github.com/Aroneru/satria-car-moto-clean"><img src="profile-cards/pin-satria-car-moto-clean.svg" width="49%" alt="Satria Car Moto" /></a>
 </p>
 
 <p align="center">
@@ -52,8 +52,8 @@
 ### 📊 GitHub stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Aroneru&show_icons=true&include_all_commits=true&count_private=true&rank_icon=percentile&custom_title=Yermi's%20GitHub%20stats&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&ring_color=58a6ff&border_color=30363d" height="180" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aroneru&layout=compact&langs_count=8&hide=jupyter%20notebook,qml&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&border_color=30363d" height="180" alt="Most used languages" />
+  <img src="profile-cards/stats.svg" height="180" alt="GitHub stats" />
+  <img src="profile-cards/top-langs.svg" height="180" alt="Most used languages" />
 </p>
 
 <p align="center">
@@ -64,7 +64,7 @@
   <summary><b>📈 More stats (click to expand)</b></summary>
   <br />
   <p align="center">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Aroneru&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=ffffff&area=true&area_color=1f6feb&title_color=58a6ff&hide_border=true&custom_title=Contribution%20graph" width="100%" alt="Contribution graph" />
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Aroneru&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=ffffff&area=true&area_color=1f6feb&title_color=58a6ff&hide_border=true&custom_title=Contribution%20graph" width="100%" alt="Contribution graph" />
   </p>
 </details>
 

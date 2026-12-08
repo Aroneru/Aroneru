@@ -1,0 +1,149 @@
+name: Profile images
+
+# Builds the images the profile README shows (the 3D calendar, the stats and
+# top-languages cards and the project pin cards) and commits them to this repo,
+# so the README doesn't depend on shared card hosts that keep getting paused.
+
+on:
+  schedule:
+    - cron: "0 18 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/profile-images.yml"
+      - ".github/3d-contrib.json"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      # Blue and neutral card colours, matching the rest of the README
+      CARD_COLORS: bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&border_color=30363d
+      PIN_OPTIONS: bg_color=0d1117&title_color=58a6ff&icon_color=8b949e&text_color=c9d1d9&border_color=30363d&description_lines_count=2
+    steps:
+      - uses: actions/checkout@v7
+
+      # Each image can fail on its own (a GitHub API hiccup, say). A failed image
+      # keeps its last good copy, the others are still committed, and the last
+      # step then marks the run as failed.
+
+      - name: 3D contribution calendar
+        id: calendar
+        continue-on-error: true
+        uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: .github/3d-contrib.json
+
+      - name: Stats card
+        id: stats
+        continue-on-error: true
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&rank_icon=percentile&custom_title=Yermi's GitHub stats&icon_color=58a6ff&ring_color=58a6ff&${{ env.CARD_COLORS }}
+          path: profile-cards/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Top languages card
+        id: top-langs
+        continue-on-error: true
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          # Notebooks swamp the chart, and GeoFishery's QGIS .qml styles count as QML
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide=jupyter notebook,qml&${{ env.CARD_COLORS }}
+          path: profile-cards/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: "Pin card: GitCity"
+        id: pin-gitcity
+        continue-on-error: true
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=GitCity&${{ env.PIN_OPTIONS }}
+          path: profile-cards/pin-gitcity.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: "Pin card: GameFeelLab"
+        id: pin-gamefeellab
+        continue-on-error: true
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=GameFeelLab&${{ env.PIN_OPTIONS }}
+          path: profile-cards/pin-gamefeellab.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: "Pin card: CekPDP"
+        id: pin-cekpdp
+        continue-on-error: true
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=CekPDP&${{ env.PIN_OPTIONS }}
+          path: profile-cards/pin-cekpdp.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: "Pin card: GeoFishery"
+        id: pin-geofishery
+        continue-on-error: true
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=GeoFishery&${{ env.PIN_OPTIONS }}
+          path: profile-cards/pin-geofishery.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: "Pin card: auto-logbook-ipb"
+        id: pin-auto-logbook-ipb
+        continue-on-error: true
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=auto-logbook-ipb&${{ env.PIN_OPTIONS }}
+          path: profile-cards/pin-auto-logbook-ipb.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: "Pin card: satria-car-moto-clean"
+        id: pin-satria-car-moto-clean
+        continue-on-error: true
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=satria-car-moto-clean&${{ env.PIN_OPTIONS }}
+          path: profile-cards/pin-satria-car-moto-clean.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for dir in profile-3d-contrib profile-cards; do
+            if [ -d "$dir" ]; then git add -A "$dir"; fi
+          done
+          if git commit -m "Update profile images"; then
+            git pull --rebase
+            git push
+          fi
+
+      - name: Report failed images
+        if: contains(steps.*.outcome, 'failure')
+        run: |
+          echo "::error::Some profile images failed to build and kept their previous copies. See the failed steps above."
+          exit 1
