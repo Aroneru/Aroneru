@@ -14,7 +14,7 @@
 - 🛠️ Building web apps with **TypeScript, React, Next.js and Laravel**
 - 🎮 Learning **Godot**: [Game Feel Lab](https://github.com/Aroneru/GameFeelLab) is where I tune jumps and screen shake
 - 🗺️ Also into maps: QGIS, PostGIS and Leaflet ([GeoFishery](https://github.com/Aroneru/GeoFishery))
-- 🧩 I like building small tools for my own problems, like [Auto Logbook IPB](https://github.com/Aroneru/auto-logbook-ipb)
+- 🧩 I like building small tools for my own problems, like [Logbookin](https://github.com/Aroneru/logbookin)
 - 📍 Indonesia
 
 ### 💻 Tech stack
@@ -39,7 +39,7 @@
   <a href="https://github.com/Aroneru/GameFeelLab"><img src="profile-cards/pin-gamefeellab.svg" width="49%" alt="Game Feel Lab" /></a>
   <a href="https://github.com/Aroneru/CekPDP"><img src="profile-cards/pin-cekpdp.svg" width="49%" alt="CekPDP" /></a>
   <a href="https://github.com/Aroneru/GeoFishery"><img src="profile-cards/pin-geofishery.svg" width="49%" alt="GeoFishery" /></a>
-  <a href="https://github.com/Aroneru/auto-logbook-ipb"><img src="profile-cards/pin-auto-logbook-ipb.svg" width="49%" alt="Auto Logbook IPB" /></a>
+  <a href="https://github.com/Aroneru/logbookin"><img src="profile-cards/pin-logbookin.svg" width="49%" alt="Logbookin" /></a>
   <a href="https://github.com/Aroneru/satria-car-moto-clean"><img src="profile-cards/pin-satria-car-moto-clean.svg" width="49%" alt="Satria Car Moto" /></a>
 </p>
 
